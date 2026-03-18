@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Portal - Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 50px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            border: 1px solid #ddd;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        input[type="text"] {
+            width: 50px; /* Make it wide enough for P or A */
+            padding: 5px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #008CBA;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #005f6b;
+        }
+    </style>
+</head>
+<body>
+    <h1>Attendance Portal - Test Page</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Student Name</th>
+                <th>Attendance (P/A)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2021-CS-001</td>
+                <td>Ali Khan</td>
+                <td><input type="text" id="attendance_2021-CS-001" placeholder="P or A"></td>
+            </tr>
+            <tr>
+                <td>2021-CS-002</td>
+                <td>Sara Ahmed</td>
+                <td><input type="text" id="attendance_2021-CS-002" placeholder="P or A"></td>
+            </tr>
+            <tr>
+                <td>2021-CS-003</td>
+                <td>Hassan Ali</td>
+                <td><input type="text" id="attendance_2021-CS-003" placeholder="P or A"></td>
+            </tr>
+            <tr>
+                <td>2021-CS-004</td>
+                <td>Fatima Noor</td>
+                <td><input type="text" id="attendance_2021-CS-004" placeholder="P or A"></td>
+            </tr>
+            <tr>
+                <td>2021-CS-005</td>
+                <td>Ahmed Raza</td>
+                <td><input type="text" id="attendance_2021-CS-005" placeholder="P or A"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <button>Submit Attendance</button>
+</body>
+</html>
